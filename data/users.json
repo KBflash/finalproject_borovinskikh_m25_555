@@ -1,0 +1,23 @@
+[
+    {
+        "user_id": 1,
+        "username": "alice",
+        "hashed_password": "f8291ddb3f4536ad44896ea4b1aaf116e6377fc2777a3ac68c7be7f97821479b",
+        "salt": "d42f15b0",
+        "registration_date": "2025-11-08T15:11:46.440514"
+    },
+    {
+        "user_id": 2,
+        "username": "bob",
+        "hashed_password": "270f569e022107e1e1c07adde3cac752982675e2465a85f41fbac0662d9682bf",
+        "salt": "24a08cd5",
+        "registration_date": "2025-11-08T15:19:22.758937"
+    },
+    {
+        "user_id": 3,
+        "username": "tom",
+        "hashed_password": "d77de6ef033042ffc93764711a373a6259d0596c1f770b4a83942119bfb4bed9",
+        "salt": "d739f5b6",
+        "registration_date": "2025-11-08T15:29:49.474296"
+    }
+]

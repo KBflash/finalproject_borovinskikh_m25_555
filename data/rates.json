@@ -1,0 +1,35 @@
+{
+  "pairs": {
+    "BTC_USD": {
+      "rate": 101656,
+      "updated_at": "2025-11-08T15:52:14.135945+00:00",
+      "source": "CoinGecko"
+    },
+    "ETH_USD": {
+      "rate": 3381.63,
+      "updated_at": "2025-11-08T15:52:14.135945+00:00",
+      "source": "CoinGecko"
+    },
+    "SOL_USD": {
+      "rate": 156.37,
+      "updated_at": "2025-11-08T15:52:14.135945+00:00",
+      "source": "CoinGecko"
+    }
+  },
+  "last_refresh": "2025-11-08T15:52:14.139819+00:00",
+  "BTC_USD": {
+    "rate": 101656,
+    "updated_at": "2025-11-08T15:52:14.135945+00:00",
+    "source": "CoinGecko"
+  },
+  "ETH_USD": {
+    "rate": 3381.63,
+    "updated_at": "2025-11-08T15:52:14.135945+00:00",
+    "source": "CoinGecko"
+  },
+  "SOL_USD": {
+    "rate": 156.37,
+    "updated_at": "2025-11-08T15:52:14.135945+00:00",
+    "source": "CoinGecko"
+  }
+}

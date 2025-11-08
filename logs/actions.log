@@ -1,0 +1,18 @@
+INFO 2025-11-08T16:12:46 2025-11-08T16:12:46 TEST user='None' currency='BTC' amount=0.1 result=OK OUTPUT='demo ok: alice → BTC 0.1'
+ERROR 2025-11-08T16:46:21 2025-11-08T16:46:21 LOGIN user='None' currency='1234' amount=None result=ERROR error_type=AttributeError error_message='DatabaseManager' object has no attribute 'read_json'
+ERROR 2025-11-08T16:50:47 2025-11-08T16:50:47 LOGIN user='None' currency='1234' amount=None result=ERROR error_type=AttributeError error_message=type object 'User' has no attribute 'from_dict'
+INFO 2025-11-08T16:54:30 2025-11-08T16:54:30 LOGIN user='None' currency='1234' amount=None result=OK
+ERROR 2025-11-08T16:54:36 2025-11-08T16:54:36 BUY user='alice' currency='BTC' amount=0.05 result=ERROR error_type=KeyError error_message='currency_code'
+INFO 2025-11-08T17:01:07 2025-11-08T17:01:07 LOGIN user='None' currency='1234' amount=None result=OK
+ERROR 2025-11-08T17:01:15 2025-11-08T17:01:15 BUY user='alice' currency='BTC' amount=0.05 result=ERROR error_type=KeyError error_message='currency_code'
+INFO 2025-11-08T17:02:53 2025-11-08T17:02:53 LOGIN user='None' currency='1234' amount=None result=OK
+INFO 2025-11-08T17:02:59 2025-11-08T17:02:59 BUY user='alice' currency='BTC' amount=0.05 result=OK OUTPUT='Покупка выполнена: 0.0500 BTC по курсу 1.00 USD/BTC\nИзменения: было 0.1000 → стало 0.1500\nОценочная стоимость: 0.05 USD'
+INFO 2025-11-08T18:00:29 2025-11-08T18:00:29 LOGIN user='None' currency='1234' amount=None result=OK
+ERROR 2025-11-08T18:00:29 2025-11-08T18:00:29 GET-RATE user='None' currency='USD' amount=None result=ERROR error_type=ApiRequestError error_message=Ошибка при обращении к внешнему API: Нет данных для BTC->USD
+ERROR 2025-11-08T18:00:29 2025-11-08T18:00:29 SHOW_PORTFOLIO user='alice' currency='None' amount=None result=ERROR error_type=ApiRequestError error_message=Ошибка при обращении к внешнему API: Нет данных для BTC->USD
+INFO 2025-11-08T18:52:08 2025-11-08T18:52:08 Starting rates update...
+INFO 2025-11-08T18:52:08 2025-11-08T18:52:08 Fetching from CoinGeckoClient...
+INFO 2025-11-08T18:52:14 2025-11-08T18:52:14 CoinGeckoClient: OK (3 rates)
+INFO 2025-11-08T18:52:14 2025-11-08T18:52:14 Fetching from ExchangeRateApiClient...
+ERROR 2025-11-08T18:52:14 2025-11-08T18:52:14 Failed to fetch from ExchangeRateApiClient: Ошибка при обращении к внешнему API: ExchangeRate-API: не задан ключ API (EXCHANGERATE_API_KEY)
+ERROR 2025-11-08T18:52:14 2025-11-08T18:52:14 Update completed with errors: ['ExchangeRateApiClient: Ошибка при обращении к внешнему API: ExchangeRate-API: не задан ключ API (EXCHANGERATE_API_KEY)']

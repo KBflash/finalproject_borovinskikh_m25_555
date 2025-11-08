@@ -1,0 +1,28 @@
+[
+    {
+        "user_id": 1,
+        "wallets": {
+            "BTC": {
+                "currency_code": "BTC",
+                "balance": 0.15000000000000002
+            },
+            "EUR": {
+                "currency_code": "EUR",
+                "balance": 150.0
+            }
+        }
+    },
+    {
+        "user_id": 2,
+        "wallets": {
+            "USD": {
+                "currency_code": "USD",
+                "balance": 50.0
+            }
+        }
+    },
+    {
+        "user_id": 3,
+        "wallets": {}
+    }
+]

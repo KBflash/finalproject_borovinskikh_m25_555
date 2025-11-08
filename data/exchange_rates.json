@@ -1,0 +1,29 @@
+[
+  {
+    "id": "BTC_USD_2025-11-08T15:52:14.135945+00:00",
+    "from_currency": "BTC",
+    "to_currency": "USD",
+    "rate": 101656,
+    "timestamp": "2025-11-08T15:52:14.135945+00:00",
+    "source": "CoinGecko",
+    "meta": {}
+  },
+  {
+    "id": "ETH_USD_2025-11-08T15:52:14.135945+00:00",
+    "from_currency": "ETH",
+    "to_currency": "USD",
+    "rate": 3381.63,
+    "timestamp": "2025-11-08T15:52:14.135945+00:00",
+    "source": "CoinGecko",
+    "meta": {}
+  },
+  {
+    "id": "SOL_USD_2025-11-08T15:52:14.135945+00:00",
+    "from_currency": "SOL",
+    "to_currency": "USD",
+    "rate": 156.37,
+    "timestamp": "2025-11-08T15:52:14.135945+00:00",
+    "source": "CoinGecko",
+    "meta": {}
+  }
+]
